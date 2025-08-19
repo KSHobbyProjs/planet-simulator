@@ -1,6 +1,8 @@
 # Planet Simulator
 Author: Keanan Scarbro <br>
-Initial Development: 8/16/2022
+Initial Development: 8/16/2022 <br>
+
+*This project was created as a self-learning exercise in interactive programs with Python and physics simulation techniques. It is primarily intended for personal study and demonstration.*
 ___
 ## Overview
 Planet Simulator is a sandbox environment for exploring orbital mechanics. It models Newtonian gravity using the Euler integration method and provides both data output and an interactive interface. The simulator runs in a Pygame window where users can create planets and apply forces by dragging with the mouse.
@@ -52,8 +54,9 @@ ___
 - Screen resolution for Pygame mode can also be adjusted in `constants.py`.
 ___
 ## Author
-**Keanan Scarbro**
-Graduate Student in Physics, North Carolina State University
-Email: scarbro.kms1@gmail.com
+**Keanan Scarbro** <br>
+Graduate Student in Physics, North Carolina State University <br>
+Email: scarbro.kms1@gmail.com<br>
+
 
 
