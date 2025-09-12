@@ -1,4 +1,3 @@
-test
 # Planet Simulator
 Author: Keanan Scarbro <br>
 Initial Development: 8/16/2022 <br>
@@ -58,6 +57,7 @@ ___
 **Keanan Scarbro** <br>
 Graduate Student in Physics, North Carolina State University <br>
 Email: scarbro.kms1@gmail.com<br>
+
 
 
 
